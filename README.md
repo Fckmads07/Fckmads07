@@ -47,12 +47,13 @@ I'm a **Computer Science student at Cégep Marie-Victorin** in Montréal, in the
 
 | Project | Description | Stack |
 |---|---|---|
-| [**RadioSense**](https://github.com/Fckmads07/Esp-32-Radio) *(in progress)* | Smart music player on an ESP32: RTTTL melodies on a buzzer, PIR presence standby, light-sensor night mode and a 16x2 I2C LCD | MicroPython · ESP32 |
+| [**RadioSense**](https://github.com/Fckmads07/Esp-32-Radio) *(in progress)* | Smart music player on an ESP32: RTTTL melodies on a buzzer, PIR presence standby, light-sensor night mode and an I2C OLED or 16x2 LCD | MicroPython · ESP32 |
 | [**portfolio**](https://github.com/Fckmads07/portfolio) · [live](https://madhav-ramdin-portfolio.vercel.app) | My portfolio, styled as a Kali Linux desktop with a GRUB-style boot menu and switchable Kali / Parrot skins. GitHub stats sync automatically every two days | React · TypeScript · Vite |
 | [**CryptoTrack**](https://github.com/Fckmads07/CryptoTrack) · [live](https://crypto-track-ljis.vercel.app) | Browse, search and favorite cryptocurrencies, powered by my own FastAPI REST API | React · Vite · Python · FastAPI |
 | [**Timer**](https://github.com/Fckmads07/Timer) | Clock, stopwatch, countdown and Pomodoro web app with world clocks, alarms and animated backgrounds | HTML · CSS · JavaScript |
 | [**Programmation-De-Plateforme**](https://github.com/Fckmads07/Programmation-De-Plateforme) | Embedded programming labs: GPIO, PWM, ADC and I2C peripherals on an ESP32 | MicroPython · ESP32 |
 | [**Meme_generator**](https://github.com/Fckmads07/Meme_generator) | Meme generator using the Imgflip API, with custom top and bottom captions | React · Vite |
+| [**claude-skills**](https://github.com/Fckmads07/claude-skills) | My Claude Code setup in one repo: plugins, skills and one-command install and update scripts | PowerShell |
 | **RPG REST API** *(in progress)* | Turn-based RPG game engine exposed as a REST API | Java |
 
 ### Coursework
