@@ -29,7 +29,7 @@ I'm a **Computer Science student at Cégep Marie-Victorin** in Montréal, in the
 ## Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,c,js,ts,mysql,react,vite,fastapi,html,css,git,linux,kali,bash,vmware,arduino,raspberrypi&theme=dark&perline=9" alt="Python, Java, C, JavaScript, TypeScript, MySQL, React, Vite, FastAPI, HTML, CSS, Git, Linux, Kali Linux, Bash, VMware, Arduino, Raspberry Pi" />
+  <img src="https://skillicons.dev/icons?i=python,java,c,js,ts,mysql,react,vite,fastapi,html,css,git,linux,kali,bash,arduino,raspberrypi&theme=dark&perline=17" alt="Python, Java, C, JavaScript, TypeScript, MySQL, React, Vite, FastAPI, HTML, CSS, Git, Linux, Kali Linux, Bash, Arduino, Raspberry Pi" />
 </p>
 
 | Area | Technologies |
